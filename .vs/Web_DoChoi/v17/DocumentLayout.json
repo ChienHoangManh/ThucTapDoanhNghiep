@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Downloads\\Compressed\\Web_DoChoi\\Web_DoChoi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92C6168B-C4F6-4FC1-924E-D926028A59C0}|Web_DoChoi.csproj|c:\\users\\admin\\downloads\\compressed\\web_dochoi\\web_dochoi\\views\\home\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92C6168B-C4F6-4FC1-924E-D926028A59C0}|Web_DoChoi.csproj|solutionrelative:views\\home\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotFound.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\Compressed\\Web_DoChoi\\Web_DoChoi\\Views\\Home\\NotFound.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\NotFound.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\Compressed\\Web_DoChoi\\Web_DoChoi\\Views\\Home\\NotFound.cshtml",
+              "RelativeToolTip": "Views\\Home\\NotFound.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T16:20:38.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
